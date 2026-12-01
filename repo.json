@@ -1,0 +1,35 @@
+{
+  "repo": "Lenovo-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "Lenovo Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Desktop (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "lenovo"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/Lenovo/IdeaCentre AIO 7 27ACH6",
+      "slug": "lenovo-ideacentre-yoga-efi",
+      "title_en": "Lenovo IdeaCentre Yoga 27-ACH RX6600M",
+      "folder": "Lenovo-IdeaCentre-Yoga-27-ACH-RX6600M",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/Lenovo/ThinkCentre M715q Gen 2",
+      "slug": "lenovo-thinkcentre-m715q-gen-2-efi",
+      "title_en": "Lenovo ThinkCentre M715q Gen 2 Ryzen",
+      "folder": "Lenovo-ThinkCentre-M715q-Gen-2-Ryzen",
+      "version": "1.0.8"
+    }
+  ]
+}
