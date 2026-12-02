@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **Lenovo IdeaCentre Yoga 27-ACH RX6600M** — [EFI Download](https://github.com/ocboot/Lenovo-Desktop-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaCentre-Yoga-27-ACH-RX6600M-EFI.7z) · [Details](https://ocboot.com/lenovo-ideacentre-yoga-efi/)
-- **Lenovo ThinkCentre M715q Gen 2 Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-Desktop-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M715q-Gen-2-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m715q-gen-2-efi/)
+- **Lenovo IdeaCentre Yoga 27-ACH RX6600M** — [EFI Download](https://github.com/ocboot/Lenovo-Desktop-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaCentre-Yoga-27-ACH-RX6600M-EFI.7z) · [Details](https://ocboot.com/lenovo-ideacentre-yoga-hackintosh-efi/)
+- **Lenovo ThinkCentre M715q Gen 2 Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-Desktop-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkCentre-M715q-Gen-2-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkcentre-m715q-gen-2-hackintosh-efi/)
 
 ## Installation Guide
 
